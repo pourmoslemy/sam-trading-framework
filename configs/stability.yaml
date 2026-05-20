@@ -1,0 +1,18 @@
+performance:
+  snapshot_interval_sec: 300
+
+health:
+  check_interval_sec: 60
+  stale_market_threshold_sec: 30
+  max_queue_depth: 1000
+  max_memory_pct: 80
+
+runner:
+  websocket_max_retries: 3
+  websocket_backoff_base_sec: 2
+
+dashboard:
+  port: 8080
+
+reporting:
+  daily_report_utc_time: "00:05"

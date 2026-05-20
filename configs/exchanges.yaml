@@ -1,0 +1,66 @@
+exchanges:
+  - name: binance
+    enabled: true
+    class: adapters.exchanges.binance_adapter.BinanceAdapter
+    symbols: [BTC/USDT, ETH/USDT]
+    poll_interval: 1.0
+    request_timeout: 10.0
+    max_retries: 3
+    rate_limit_calls: 20
+    rate_limit_period: 1.0
+    ws_enabled: true
+    proxy: "socks5://127.0.0.1:1080"
+    api_key: "${BINANCE_API_KEY}"
+    api_secret: "${BINANCE_API_SECRET}"
+
+  - name: coinbase
+    enabled: false
+    class: adapters.exchanges.coinbase_adapter.CoinbaseAdapter
+    symbols: [BTC/USDT, ETH/USDT]
+    poll_interval: 1.5
+    request_timeout: 10.0
+    max_retries: 3
+    rate_limit_calls: 10
+    rate_limit_period: 1.0
+    ws_enabled: true
+    api_key: "${COINBASE_API_KEY}"
+    api_secret: "${COINBASE_API_SECRET}"
+
+  - name: kraken
+    enabled: false
+    class: adapters.exchanges.kraken_adapter.KrakenAdapter
+    symbols: [BTC/USDT, ETH/USDT]
+    poll_interval: 1.5
+    request_timeout: 12.0
+    max_retries: 3
+    rate_limit_calls: 8
+    rate_limit_period: 1.0
+    ws_enabled: true
+    api_key: "${KRAKEN_API_KEY}"
+    api_secret: "${KRAKEN_API_SECRET}"
+
+  - name: bybit
+    enabled: false
+    class: adapters.exchanges.bybit_adapter.BybitAdapter
+    symbols: [BTC/USDT, ETH/USDT]
+    poll_interval: 1.0
+    request_timeout: 10.0
+    max_retries: 3
+    rate_limit_calls: 15
+    rate_limit_period: 1.0
+    ws_enabled: true
+    api_key: "${BYBIT_API_KEY}"
+    api_secret: "${BYBIT_API_SECRET}"
+
+  - name: okx
+    enabled: false
+    class: adapters.exchanges.okx_adapter.OkxAdapter
+    symbols: [BTC/USDT, ETH/USDT]
+    poll_interval: 1.0
+    request_timeout: 10.0
+    max_retries: 3
+    rate_limit_calls: 15
+    rate_limit_period: 1.0
+    ws_enabled: true
+    api_key: "${OKX_API_KEY}"
+    api_secret: "${OKX_API_SECRET}"

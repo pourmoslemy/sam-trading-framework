@@ -1,0 +1,6 @@
+risk:
+  max_position_usdt_per_symbol: 200
+  max_total_exposure_usdt: 500
+  max_single_order_usdt: 100
+  max_orders_per_minute: 20
+  max_daily_loss_usdt: 50

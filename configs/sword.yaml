@@ -1,0 +1,100 @@
+# ==========================================
+# SWORD Engine v14.0 Configuration
+# ==========================================
+sword:
+  # ----------------------------------------
+  # 1. SFI Engine Settings
+  # ----------------------------------------
+  sfi_gvr_window: 42
+  sfi_fft_noise_percentile: 75.0
+  sfi_cycle_threshold: 0.65
+  sfi_crisis_threshold: -0.40
+  regime_smoothing_window: 5
+
+  # ----------------------------------------
+  # 2. Trend Filter Settings
+  # ----------------------------------------
+  trend_ema_fast: 12
+  trend_ema_slow: 26
+  trend_adx_period: 14
+  trend_adx_threshold: 25.0
+
+  # ----------------------------------------
+  # 3. Severity Calculator Weights
+  # ----------------------------------------
+  severity_weights:
+    sfi: 0.50
+    trend: 0.30
+    volatility: 0.20
+
+  # ----------------------------------------
+  # 4. Hybrid Regime Engine
+  # ----------------------------------------
+  hybrid_weights:
+    sfi: 0.50
+    trend: 0.25
+    severity: 0.25
+  regime_persistence: 3
+  
+  # Risk Multipliers based on Regime
+  risk_mult_strong_cycles: 2.20
+  risk_mult_normal: 1.00
+  risk_mult_fragile: 0.35
+  risk_mult_crisis: 0.05
+
+  # ----------------------------------------
+  # 5. Blades (Execution Logic)
+  # ----------------------------------------
+  katana_momentum_window: 20
+  katana_entry_threshold: 0.02
+  
+  wakizashi_rsi_period: 14
+  wakizashi_oversold: 30.0
+  wakizashi_overbought: 70.0
+  wakizashi_bb_window: 20
+  wakizashi_bb_std: 2.0
+
+  # ----------------------------------------
+  # 6. Position Sizer & Risk Management
+  # ----------------------------------------
+  max_leverage: 3.0
+  min_position: 0.05
+  turnover_limit: 0.40
+  transaction_cost_bps: 10.0
+
+  # ----------------------------------------
+  # 7. Kill Switch (Circuit Breaker)
+  # ----------------------------------------
+  kill_max_drawdown: 0.15
+  kill_max_consecutive_losses: 5
+  kill_cooldown_ticks: 10
+# configs/sword.yaml
+l1:
+  sample_interval_ms: 500.0
+  alpha_emv: 0.10
+  alpha_vol: 0.06
+  alpha_vov: 0.04
+  alpha_trend: 0.08
+  obi_levels: 5
+  vol_window: 60
+  
+  # Warmup
+  min_warmup_trades: 10
+  min_warmup_books: 3
+  
+  # Signal
+  signal_threshold: 0.001
+  signal_min_interval: 0.0
+  
+  # Weights
+  sfi_weights: [0.4, 0.3, 0.3]
+  liquidity_weights: [0.4, 0.3, 0.3]
+  
+  # Regime
+  regime_threshold_trending: 0.6
+  regime_threshold_volatile: 0.025
+  regime_threshold_quiet: 0.005
+  vol_regime_low: 0.008
+  vol_regime_high: 0.020
+  vol_regime_extreme: 0.040
+  min_adv_threshold: 1000.0

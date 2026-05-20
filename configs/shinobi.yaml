@@ -1,0 +1,23 @@
+default_slicer: twap
+
+twap:
+  duration_seconds: 300
+  num_slices: 10
+
+vwap:
+  participation_rate: 0.1
+
+iceberg:
+  visible_quantity_ratio: 0.2
+
+slippage:
+  impact_coefficient: 0.1
+  spread_weight: 1.0
+
+routing:
+  liquidity_weight: 0.5
+  latency_weight: 0.2
+
+risk:
+  max_spread_bps: 50
+  max_participation_rate: 0.25

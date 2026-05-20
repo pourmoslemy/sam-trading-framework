@@ -1,0 +1,14 @@
+target_portfolio_vol: 0.15
+max_asset_weight: 0.30
+min_asset_weight: 0.02
+kelly_fraction: 0.50
+correlation_limit: 0.80
+rebalance_threshold: 0.08
+ewma_decay: 0.94
+max_leverage: 2.0
+min_leverage: 0.0
+drawdown_halt: 0.15
+min_signal_trending: 0.12
+min_signal_ranging: 0.20
+min_signal_volatile: 0.25
+min_signal_crisis: 1.0

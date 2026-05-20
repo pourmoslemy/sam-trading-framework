@@ -1,0 +1,20 @@
+websocket:
+  nobitex:
+    enabled: true
+    url: "wss://api.nobitex.ir/ws"
+    symbols: ["BTCUSDT", "ETHUSDT"]
+    channels: ["orderbook", "trades", "ticker"]
+    reconnect:
+      max_attempts: 10
+      backoff_base: 2
+      max_delay: 60
+
+  wallex:
+    enabled: true
+    url: "wss://api.wallex.ir/ws"
+    symbols: ["BTCUSDT", "ETHUSDT"]
+    channels: ["orderbook", "trades", "ticker"]
+    reconnect:
+      max_attempts: 10
+      backoff_base: 2
+      max_delay: 60
